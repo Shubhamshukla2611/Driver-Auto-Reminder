@@ -1,0 +1,30 @@
+# Python-generated files
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# Environment and secrets
+.env
+.env.*
+*.env
+service-account*.json
+client_secret*.json
+credentials*.json
+*.pem
+*.key
+*.crt
+
+# Local/editor files
+.vscode/
+.DS_Store
+*.log
